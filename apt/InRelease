@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Codename: stable
+Date: Fri, 04 Dec 2026 17:01:10 +0000
+Description: VaultPanel packages
+Label: VaultPanel
+Origin: VaultPanel
+Suite: stable
+MD5Sum:
+ f13fcfae95c2e77fcea9f622877582fd             4859 Packages
+ bdfb6beca491c67a9e0f966076f51546             1423 Packages.gz
+ 5d6addfae71ff2566f664e0dda027ef8              139 Release
+SHA1:
+ 552b48f57c730afb09eab4fbfb8baf9cfee17090             4859 Packages
+ 85288352325a49c8dbc83ddfc36b1070b3acdd64             1423 Packages.gz
+ 47519d687bef0925b89d7e7fdc59005701b5c060              139 Release
+SHA256:
+ 9619ed6ec98ac40cc671f12c1853ca287c5e8923f7e72e45e8c01d7b250ce252             4859 Packages
+ 88e057858d62b73af974eba47eca37b66021da0ae866a89e56b28ae12b3d55c9             1423 Packages.gz
+ b288040bd9296b531c359d6b20f77c5d8dded9c7825e5b87ad5cbf78638e4332              139 Release
+SHA512:
+ 287e8cd8026df4235859b8eae536e208cc21ed3e65935aeed54458507ad2b199b3d157483026ce80e9bc8ed7427ab4f7865b081ccbdc86ec8a43d69ecbee25f5             4859 Packages
+ e589969e9134170ecfe475af49bbf6856cde4445ee67664ac8e138bff2ab6c5f4b6fbb0dd2c8e56c1049618aa57c33ecb6287a708596823b1183c04ae9b77ec4             1423 Packages.gz
+ 8e679bb696c06b45049fcc5182aa39b6e26009a5dd3bc9dad9cbff2ba684d3a571e7ced14931cf6244770c246e03dda3588462a36101e565048f8323348af676              139 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEebNNedKn0N5Uo9kGtipHwu0ndaYFAmsS8dYACgkQtipHwu0n
+dabz2Q/9G3gk/Ww/VBsVNWLEca2kMogtx2DRcFyubQdwloaHLRzcfi+Z6WGmYtuU
+SErVq/tbh1ftvWhmEtr/xW7uKmiQnVooSV7jk7N2x75BuHoHu2NBXPAYul9osu2A
+F8i0qrUnYOZxOR1TNILEOMVkdbeGQSD1zSheVSxK7A0QapSe3r++28gx+MhgBSIE
+3IRillLE0eZUXci7AGtkD66ZAV0Ir/Cxq6rLbgD9COMjsYPcHT2J+OKROOIY+LkM
+EiXUhCddpRwhg5hWGZrnEKdifu49pxsEXj3tbfrU+4B6/pJXS7bGpCP0YjbtLaRb
+aYigVZFo2ZNev2o65h/yKH5fYoUrhoENFkveUuRa8k5QWOw8qeA2eLSPAu4YvG2b
+E3TCl+M+/GUx0lCUIvY+h58j21wyj1xc8nDSzG3gxJfB/bOYFgCIJwwg4wLZQyTT
++t/tJeOs7ywjmAHIYzgcFSp+uiIC1hsZrZGFfGI7sTUpAgXCrNjWtz/WGEUC6W1G
+OsuHmfgy3DU4v+RvmFGVUodAx676Y+ki22GWl9spx/GZ+zGIKiWRbpWP/4yV0QuN
+aSHbl9DCfpEcC7rN9N4ClGkNlodrkHbNTG2sxIZOdmiT9pLMua0Irf993q+PeN7K
+srZ01Ni/LWPw9feUlkrY/YriB9RlnkJVopMaWE3/U2cMmT5n2p8=
+=Hz8R
+-----END PGP SIGNATURE-----
