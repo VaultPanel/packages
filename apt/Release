@@ -1,0 +1,22 @@
+Codename: stable
+Date: Tue, 08 Dec 2026 06:03:50 +0000
+Description: VaultPanel packages
+Label: VaultPanel
+Origin: VaultPanel
+Suite: stable
+MD5Sum:
+ 3e6b3a6323c4ffc8e6a419b912ad2d60             4861 Packages
+ 24248384b9d37638446eb8392dda75c3             1428 Packages.gz
+ 43cc94b7236c6543d9b59b1f150624a4              139 Release
+SHA1:
+ b472466fd7e11501b7d92b6db43ecbe2e3b34aee             4861 Packages
+ 8accbe05d4572a9dcbddd1a5e1aa20da96f98db2             1428 Packages.gz
+ 60536d46fe3d6098cb8e9f1000998bc5cca1dd52              139 Release
+SHA256:
+ 75be4daa282f0a52725a94f6f545303a3dd57f91818cb807dbe71e38ad2b0b42             4861 Packages
+ a5677cc7600cde697de1417c594c2650543f0b8fd440e13594492971b221af8f             1428 Packages.gz
+ e86d489ed6d24e1fb8a2891e32bfa7328d9058e1acbe579142a696c8c42c7e37              139 Release
+SHA512:
+ ef3c7f552759e9ab517570e46eec22b06c4ecb2207003558fca4bda51450b43e05c2a8d1ea04c9fea55f0bee8e692fcf1d02f6d0b6e5339df4bf957f5b10db4c             4861 Packages
+ 23a5f2a1feceb09025cc4cfa962ea1acde4502f7cbe085a07892e87b79d4a9b12246aa189ac03db1115f584affdb8429b98e05391269fe338bb682dcf1241024             1428 Packages.gz
+ e8f8cbeb690df3565bacf285454ab2bd4c0d6764e6d7050a98faf53aced850a0a9d2cb6c8f70f9b3854402abc5f5156270b3d81add8bb0eec3c8dd177d76f04a              139 Release
